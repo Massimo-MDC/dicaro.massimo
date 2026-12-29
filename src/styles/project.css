@@ -163,8 +163,8 @@ canvas {
   gap: 32px 64px;
   align-items: center;
 }
-.halves.wide-gap {
-  gap: 40px 64px;
+.halves.learned {
+  align-items: start;
 }
 .halves > div {
   display: flex;
@@ -252,21 +252,6 @@ canvas {
 }
 .limits p {
   max-width: 34em;
-}
-.slot {
-  width: 100%;
-  aspect-ratio: 4/3;
-  background: var(--peach);
-  border: 4px solid #000;
-  border-radius: 18px;
-  box-sizing: border-box;
-  overflow: hidden;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  text-align: center;
-  font-weight: 600;
-  padding: 12px;
 }
 .phones {
   display: grid;

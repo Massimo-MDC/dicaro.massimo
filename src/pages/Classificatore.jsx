@@ -120,15 +120,13 @@ export function Classificatore() {
       </section>
 
       <section className="line">
-        <div className="box halves wide-gap">
+        <div className="box halves learned">
+          <h3 className="h-step">Cosa ho imparato</h3>
           <div>
-            <h3 className="h-step">Cosa ho imparato</h3>
             <p className="par">Il sistema più solido non è un modello solo. Le regole classiche bastano per isolare la foglia, le reti servono dove le malattie si assomigliano.</p>
             <p className="par">I prossimi passi: foto scattate in campo, macchie segnate da una persona e una rete addestrata sui ritagli.</p>
             <Button href={CLASSIFIER_REPO}>Guarda il codice su GitHub</Button>
           </div>
-          {/* Qui va la schermata della demo: metti l'immagine in src/assets e sostituisci il riquadro con <img> */}
-          <div className="slot">Schermata della demo con una foglia analizzata</div>
         </div>
       </section>
 
