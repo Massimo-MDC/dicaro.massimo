@@ -10,7 +10,7 @@ export const LANGS = {
     choose: 'Lingua',
     back: 'Torna alla home',
     next: 'Prossimo progetto',
-    drag: 'Trascina per ruotare',
+    drag: 'Trascina per girarlo',
     vat: 'Partita IVA ',
   },
   en: {
@@ -21,7 +21,7 @@ export const LANGS = {
     choose: 'Language',
     back: 'Back to home',
     next: 'Next project',
-    drag: 'Drag to rotate',
+    drag: 'Drag to turn it',
     vat: 'VAT no. IT',
   },
 }
