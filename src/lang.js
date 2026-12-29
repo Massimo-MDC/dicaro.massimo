@@ -11,7 +11,7 @@ export const LANGS = {
     back: 'Torna alla home',
     next: 'Prossimo progetto',
     drag: 'Trascina per girarlo',
-    vat: 'Partita IVA',
+    vat: 'Partita IVA ',
   },
   en: {
     lang: 'en',

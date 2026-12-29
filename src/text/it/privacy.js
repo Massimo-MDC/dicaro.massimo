@@ -16,7 +16,9 @@ export const t = {
       'I dettagli sono nella [documentazione di Vercel](https://vercel.com/docs/analytics/privacy-policy).',
     ]],
     ['Quando mi scrivi', [
-      "Se mi mandi un'email o un messaggio su LinkedIn, ricevo il tuo nome, il tuo contatto e quello che hai scritto. Li uso solo per leggerti e risponderti: niente pubblicità, niente newsletter, e non li passo ad altre persone o aziende.",
+      'Il sito non ha un modulo da compilare. Se clicchi sulla mia email si apre il tuo programma di posta, se clicchi su LinkedIn si apre il mio profilo: il messaggio lo scrivi e lo invii da lì.',
+      'Il messaggio arriva direttamente a me, nella mia casella Gmail o su LinkedIn. Il sito non lo legge e non ne salva una copia.',
+      'Io vedo il tuo nome, il tuo contatto e quello che hai scritto, e ti rispondo da lì. Uso questi dati solo per risponderti: niente pubblicità, niente newsletter, e non li passo ad altre persone o aziende.',
       'Tengo la conversazione finché serve a risponderti, poi la cancello. Se iniziamo a lavorare insieme, conservo i messaggi e i documenti per il tempo richiesto dalla legge.',
       'Posso usare questi dati perché sei tu a scrivermi e mi servono per darti una risposta (articolo 6 del GDPR, lettere b e f).',
     ]],

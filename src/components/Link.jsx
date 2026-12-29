@@ -38,7 +38,7 @@ export function Legal() {
   return (
     <div className="legal">
       <span>Massimo Di Caro</span>
-      {PARTITA_IVA && <span>{vat} {PARTITA_IVA}</span>}
+      {PARTITA_IVA && <span>{vat}{PARTITA_IVA}</span>}
       <a href={paths.privacy}>Privacy</a>
     </div>
   )
