@@ -37,6 +37,10 @@ Ogni indirizzo è una pagina vera: `/`, `/classificatore`, `/gestionale`, `/priv
 
 Le animazioni si fermano per chi ha chiesto meno movimento nelle impostazioni del dispositivo. Senza 3D resta il disegno piatto.
 
+## Visite
+
+Le conta Vercel Web Analytics, senza cookie: i dati sono nella scheda Analytics del progetto su Vercel. Se lo togli o lo cambi, aggiorna anche `privacy.js` in `src/text/it/` e `src/text/en/`.
+
 ## Rilascio
 
 Si lavora su `dev`, che ha un suo link di prova su Vercel. Quando va bene si unisce a `main`, che aggiorna il sito online.
