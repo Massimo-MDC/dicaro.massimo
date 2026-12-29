@@ -4,7 +4,7 @@ export const t = {
   short: 'This site uses no cookies, does not follow you to other sites and has no forms to fill in.',
   sections: [
     ['Who handles your data', [
-      'The data controller is Massimo Di Caro, Palma di Montechiaro (AG), Italy. For any question you can write to me: {me}.',
+      'The data controller is Massimo Di Caro, Agrigento (AG), Italy. For any question you can write to me: {me}.',
     ]],
     ['When you visit the site', [
       'The site is hosted by Vercel Inc., in the United States. To show you the pages and protect the service, Vercel processes some technical data: your IP address, the approximate area it derives from it, and information about your device and browser.',
@@ -16,8 +16,9 @@ export const t = {
       'The details are in the [Vercel documentation](https://vercel.com/docs/analytics/privacy-policy).',
     ]],
     ['When you write to me', [
-      'If you contact me, I use your address and what you write only to reply. The legal basis is your request or, if it is not about possible work together, the legitimate interest in answering you.',
-      'I keep messages for as long as it takes to handle the request. If we end up working together, I keep them for the time required by law. I do not pass them on to anyone.',
+      'If you send me an email or a LinkedIn message, I receive your name, your contact details and what you wrote. I use them only to read your message and reply: no advertising, no newsletters, and I do not pass them on to other people or companies.',
+      'I keep the conversation for as long as I need it to reply, then I delete it. If we start working together, I keep the messages and documents for the time required by law.',
+      'I can use this data because you are the one writing to me and I need it to give you an answer (Article 6 of the GDPR, points b and f).',
     ]],
     ['Links to other sites', [
       'GitHub, LinkedIn and Kaggle have their own privacy rules, which apply from the moment you open the link.',

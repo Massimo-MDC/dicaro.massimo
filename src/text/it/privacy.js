@@ -4,7 +4,7 @@ export const t = {
   short: 'Questo sito non usa cookie, non ti segue su altri siti e non ha moduli da compilare.',
   sections: [
     ['Chi tratta i dati', [
-      'Il titolare del trattamento è Massimo Di Caro, Palma di Montechiaro (AG). Per qualsiasi domanda puoi scrivermi: {me}.',
+      'Il titolare del trattamento è Massimo Di Caro, Agrigento (AG). Per qualsiasi domanda puoi scrivermi: {me}.',
     ]],
     ['Quando visiti il sito', [
       'Il sito è ospitato da Vercel Inc., negli Stati Uniti. Per mostrarti le pagine e proteggere il servizio, Vercel tratta alcuni dati tecnici: il tuo indirizzo IP, la zona approssimativa che ne ricava e le informazioni sul dispositivo e sul browser.',
@@ -16,8 +16,9 @@ export const t = {
       'I dettagli sono nella [documentazione di Vercel](https://vercel.com/docs/analytics/privacy-policy).',
     ]],
     ['Quando mi scrivi', [
-      'Se mi contatti, uso il tuo indirizzo e quello che mi scrivi solo per risponderti. La base giuridica è la tua richiesta o, se non riguarda un possibile lavoro insieme, il legittimo interesse a risponderti.',
-      'Conservo i messaggi per il tempo che serve a gestire la richiesta. Se nasce una collaborazione, li tengo per il tempo previsto dalla legge. Non li cedo a nessuno.',
+      "Se mi mandi un'email o un messaggio su LinkedIn, ricevo il tuo nome, il tuo contatto e quello che hai scritto. Li uso solo per leggerti e risponderti: niente pubblicità, niente newsletter, e non li passo ad altre persone o aziende.",
+      'Tengo la conversazione finché serve a risponderti, poi la cancello. Se iniziamo a lavorare insieme, conservo i messaggi e i documenti per il tempo richiesto dalla legge.',
+      'Posso usare questi dati perché sei tu a scrivermi e mi servono per darti una risposta (articolo 6 del GDPR, lettere b e f).',
     ]],
     ['I link ad altri siti', [
       'GitHub, LinkedIn e Kaggle hanno le loro regole sulla privacy, che valgono da quando apri il link.',
