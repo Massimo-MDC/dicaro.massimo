@@ -1,4 +1,4 @@
-import { EMAIL, GITHUB, LINKEDIN } from '../links'
+import { EMAIL, GITHUB, LINKEDIN, PARTITA_IVA } from '../links'
 
 // Link di testo con la sottolineatura che si ridisegna
 export function NavLink({ href, children, className = '' }) {
@@ -15,6 +15,17 @@ export function Contacts({ mail = true }) {
       {mail && EMAIL && <NavLink href={`mailto:${EMAIL}`}>{EMAIL}</NavLink>}
       <NavLink href={GITHUB}>GitHub</NavLink>
       <NavLink href={LINKEDIN}>LinkedIn</NavLink>
+    </div>
+  )
+}
+
+// La riga in fondo a ogni pagina
+export function Legal() {
+  return (
+    <div className="legal">
+      <span>Massimo Di Caro</span>
+      {PARTITA_IVA && <span>Partita IVA {PARTITA_IVA}</span>}
+      <a href="/privacy">Privacy</a>
     </div>
   )
 }

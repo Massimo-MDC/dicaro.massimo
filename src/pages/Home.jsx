@@ -16,7 +16,7 @@ import chiAlto from '../art/chi-sono-alto.svg?raw'
 import scrivania from '../art/scrivania.svg?raw'
 import ciao from '../art/ciao.svg?raw'
 import { Art } from '../components/Art'
-import { Button, Contacts, NavLink } from '../components/Link'
+import { Button, Contacts, Legal, NavLink } from '../components/Link'
 import { Veil } from '../components/Veil'
 import { GITHUB } from '../links'
 import { homeMotion } from '../motion/home'
@@ -160,6 +160,7 @@ export function Home() {
           <Art svg={ciao} />
         </div>
       </footer>
+      <Legal />
       <Veil />
     </div>
   )

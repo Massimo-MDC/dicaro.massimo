@@ -1,5 +1,5 @@
 import { Art } from './Art'
-import { Contacts, NavLink } from './Link'
+import { Contacts, Legal, NavLink } from './Link'
 
 // I pezzi delle pagine progetto
 export function Opening({ tone, next, title, flat, label }) {
@@ -73,11 +73,14 @@ export function Shot({ src, alt, height = 478, children }) {
 
 export function Next({ tone, href, children }) {
   return (
-    <footer className={`line ${tone}`}>
-      <div className="box next">
-        <div><p>Prossimo progetto</p><NavLink className="to" href={href}>{children}</NavLink></div>
-        <Contacts />
-      </div>
-    </footer>
+    <>
+      <footer className={`line ${tone}`}>
+        <div className="box next">
+          <div><p>Prossimo progetto</p><NavLink className="to" href={href}>{children}</NavLink></div>
+          <Contacts />
+        </div>
+      </footer>
+      <Legal />
+    </>
   )
 }

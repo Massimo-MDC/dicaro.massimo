@@ -99,3 +99,24 @@ a.btn:hover {
 .line {
   border-top: 4px solid #000;
 }
+
+.legal {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 32px;
+  align-items: center;
+  background: #000;
+  color: #fff;
+  padding: 14px max(var(--side), calc((100% - 1344px) / 2));
+  font-size: 17px;
+}
+.legal a,
+.legal a:hover {
+  color: #fff;
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+}
+.legal a:focus-visible {
+  outline: 4px solid #fff;
+}

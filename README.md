@@ -19,7 +19,7 @@ npm run lint
 | Cosa | Dove |
 |---|---|
 | Testi e contenuti di ogni pagina | `src/pages/` |
-| Mail, GitHub e LinkedIn | `src/links.js` |
+| Mail, partita IVA, GitHub e LinkedIn | `src/links.js` |
 | Colori e stili comuni | `src/styles/base.css` |
 | Disegni e lettere tagliate a mano | `src/art/` |
 | Foglia e trattore in 3D | `src/scenes/` |
@@ -28,7 +28,7 @@ npm run lint
 
 ## Come funziona
 
-Ogni indirizzo è una pagina vera: `/`, `/classificatore`, `/gestionale`. Vercel mostra `404.html` da solo per gli indirizzi che non esistono.
+Ogni indirizzo è una pagina vera: `/`, `/classificatore`, `/gestionale`, `/privacy`. Vercel mostra `404.html` da solo per gli indirizzi che non esistono.
 
 `npm run build` scrive il contenuto delle pagine direttamente nell'HTML (`scripts/prerender.mjs`): si vede subito e lo leggono i motori di ricerca.
 
