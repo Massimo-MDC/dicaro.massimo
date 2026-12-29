@@ -5,8 +5,8 @@ import { Oops } from '../components/Oops'
 import { LANGS } from '../lang'
 
 const TEXT = {
-  it: { title: "Questa pagina non c'è", text: 'Il link è sbagliato oppure la pagina è stata spostata.' },
-  en: { title: "This page isn't here", text: 'The link is wrong or the page has been moved.', label: '404, with Massimo looking through the zero' },
+  it: { title: 'Questa pagina non esiste', text: 'Il link potrebbe essere sbagliato oppure la pagina è stata spostata.' },
+  en: { title: 'Page not found', text: 'The link may be wrong, or the page may have been moved.', label: '404, with Massimo looking through the zero' },
 }
 const never = () => () => {}
 
