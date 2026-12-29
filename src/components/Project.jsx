@@ -1,20 +1,23 @@
 import { Art } from './Art'
-import { Contacts, Legal, NavLink } from './Link'
+import { useLang } from '../lang'
+import { Contacts, LangSwitch, Legal, NavLink } from './Link'
 
 // I pezzi delle pagine progetto
 export function Opening({ tone, next, title, flat, label }) {
+  const { paths, menu, back, next: nextWord, drag } = useLang()
   return (
     <div className={`opening ${tone}`}>
-      <nav className="top" aria-label="Principale">
-        <NavLink href="/">Torna alla home</NavLink>
-        <NavLink href={next}>Prossimo progetto</NavLink>
+      <nav className="top" aria-label={menu}>
+        <NavLink href={paths.home}>{back}</NavLink>
+        <NavLink href={paths[next]}>{nextWord}</NavLink>
+        <LangSwitch />
       </nav>
       <div className="show">
         <Art svg={title} />
         <div className="flat"><Art svg={flat} /></div>
         <canvas tabIndex={0} role="img" aria-label={label} />
       </div>
-      <p className="hint">Trascina per girarlo</p>
+      <p className="hint">{drag}</p>
     </div>
   )
 }
@@ -71,12 +74,13 @@ export function Shot({ src, alt, height = 478, children }) {
   )
 }
 
-export function Next({ tone, href, children }) {
+export function Next({ tone, to, children }) {
+  const { paths, next } = useLang()
   return (
     <>
       <footer className={`line ${tone}`}>
         <div className="box next">
-          <div><p>Prossimo progetto</p><NavLink className="to" href={href}>{children}</NavLink></div>
+          <div><p>{next}</p><NavLink className="to" href={paths[to]}>{children}</NavLink></div>
           <Contacts />
         </div>
       </footer>

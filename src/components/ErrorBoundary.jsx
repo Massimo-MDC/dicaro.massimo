@@ -11,9 +11,10 @@ export class ErrorBoundary extends Component {
 
   render() {
     if (!this.state.failed) return this.props.children
+    const en = document.documentElement.lang === 'en'
     return (
-      <Oops title="Qualcosa si è bloccato" text="Ricarica la pagina. Se succede ancora, scrivimi.">
-        <button className="btn" type="button" onClick={() => location.reload()}>Ricarica la pagina</button>
+      <Oops title={en ? 'Something got stuck' : 'Qualcosa si è bloccato'} text={en ? 'Reload the page. If it happens again, write to me.' : 'Ricarica la pagina. Se succede ancora, scrivimi.'}>
+        <button className="btn" type="button" onClick={() => location.reload()}>{en ? 'Reload the page' : 'Ricarica la pagina'}</button>
       </Oops>
     )
   }

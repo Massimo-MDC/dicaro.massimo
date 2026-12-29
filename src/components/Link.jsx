@@ -1,3 +1,4 @@
+import { LANGS, useLang } from '../lang'
 import { EMAIL, GITHUB, LINKEDIN, PARTITA_IVA } from '../links'
 
 // Link di testo con la sottolineatura che si ridisegna
@@ -19,13 +20,26 @@ export function Contacts({ mail = true }) {
   )
 }
 
+// IT / EN: porta alla stessa pagina nell'altra lingua
+export function LangSwitch() {
+  const { lang, page, choose } = useLang()
+  return (
+    <div className="langs" role="group" aria-label={choose}>
+      {Object.values(LANGS).map((l) => (
+        <a key={l.lang} href={l.paths[page]} lang={l.lang} hrefLang={l.lang} aria-label={l.name} aria-current={l.lang === lang ? 'true' : undefined}>{l.lang.toUpperCase()}</a>
+      ))}
+    </div>
+  )
+}
+
 // La riga in fondo a ogni pagina
 export function Legal() {
+  const { paths, vat } = useLang()
   return (
     <div className="legal">
       <span>Massimo Di Caro</span>
-      {PARTITA_IVA && <span>Partita IVA {PARTITA_IVA}</span>}
-      <a href="/privacy">Privacy</a>
+      {PARTITA_IVA && <span>{vat} {PARTITA_IVA}</span>}
+      <a href={paths.privacy}>Privacy</a>
     </div>
   )
 }

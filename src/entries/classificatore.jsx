@@ -1,4 +1,5 @@
 import { Classificatore } from '../pages/Classificatore'
 import { start } from '../shared'
+import { t } from '../text/it/classificatore'
 
-start(<Classificatore />)
+start(<Classificatore t={t} />)

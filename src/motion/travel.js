@@ -1,3 +1,5 @@
+import { LANGS } from '../lang'
+
 // Leaving for another page: the drawing you pressed grows into the next page's opening
 export function travel() {
   const veil = document.querySelector('.veil'),
@@ -23,9 +25,10 @@ export function travel() {
       W = innerWidth,
       H = innerHeight,
       pic = a.closest('article') && a.closest('article').querySelector('[data-pic]')
-    const paint = { '/classificatore': '#EC662E', '/gestionale': '#FBD9CB' }[to] || '#fff',
+    const page = Object.values(LANGS).flatMap((l) => Object.entries(l.paths)).find(([, path]) => path === to)?.[0]
+    const paint = { vite: '#EC662E', terra: '#FBD9CB' }[page] || '#fff',
       b = pic ? pic.getBoundingClientRect() : { left: 0, top: H, right: W, bottom: H }
-    const thing = veil.querySelector(`[data-to="${to}"]`),
+    const thing = veil.querySelector(`[data-to="${page}"]`),
       go = { duration: 640, easing: 'cubic-bezier(.6,0,.15,1)', fill: 'both' }
     veil.style.display = 'block'
     veil.querySelectorAll('svg').forEach((s) => {
@@ -53,7 +56,7 @@ export function travel() {
       const at = (px, py, k, q = 1) => `translate(${px}px, ${py}px) scale(${k * q}, ${k})`
       if (left) left.style.visibility = 'hidden'
       const start = from ? at(from.left, from.top, from.width / w) : at(x, H + 40, k0)
-      const end = to === '/classificatore' ? at(x + w * k0 * 0.49, y, k0, 0.02) : at(W + 60, y, k0)
+      const end = page === 'vite' ? at(x + w * k0 * 0.49, y, k0, 0.02) : at(W + 60, y, k0)
       thing.animate(
         [
           { transform: start, easing: 'cubic-bezier(.5,0,.2,1)' },
@@ -72,7 +75,7 @@ export function travel() {
     )
     setTimeout(lift, 3200)
   }
-  const links = [...document.querySelectorAll('a[href^="/"]')]
+  const links = [...document.querySelectorAll('a[href^="/"]:not([hreflang])')]
   links.forEach((a) => a.addEventListener('click', press))
   const back = (e) => {
     if (e.persisted) lift()
