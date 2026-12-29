@@ -1,0 +1,52 @@
+.oops a:focus-visible,
+.oops button:focus-visible {
+  outline: 4px solid #000;
+  outline-offset: 4px;
+}
+.oops {
+  background: var(--peach);
+  color: #000;
+  min-height: 100vh;
+  min-height: 100svh;
+  box-sizing: border-box;
+  font-family: Barlow, 'Helvetica Neue', Arial, sans-serif;
+  font-size: 20px;
+  line-height: 1.5;
+  overflow-x: clip;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 40px var(--side) 56px;
+}
+.oops > div {
+  width: 100%;
+  max-width: 1120px;
+  margin: 0 auto;
+}
+.oops .say {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: end;
+  gap: 24px 64px;
+  margin-top: clamp(28px, 4vw, 52px);
+}
+.oops h1 {
+  margin-bottom: 10px;
+}
+.oops p {
+  max-width: 30em;
+}
+.oops .btn {
+  align-self: auto;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .up {
+    animation: up 1.1s 0.35s var(--land) backwards;
+  }
+}
+@keyframes up {
+  from {
+    transform: translateY(420px);
+  }
+}
