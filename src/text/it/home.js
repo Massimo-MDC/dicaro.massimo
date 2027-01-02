@@ -58,7 +58,7 @@ export const t = {
   studiesTitle: 'Studi',
   studies: [
     ['Dal 2024, in corso', 'BSc in Computer Engineering & Artificial Intelligence', 'EPICODE Institute of Technology, terzo anno, interamente in inglese.'],
-    ['2025 – 2026', 'Diploma tecnico in Informatica e Telecomunicazioni', "I.I.S. G.B. Odierna, in parallelo all'università."],
+    ['2025 – 2026', 'Diploma tecnico in Informatica e Telecomunicazioni', 'I.I.S. G.B. Odierna.'],
     ['2019 – 2024', 'Liceo scientifico, scienze applicate', 'I.I.S. G.B. Odierna.'],
   ],
 

@@ -64,7 +64,7 @@ export const t = {
   studiesTitle: 'Education',
   studies: [
     ['Since 2024, ongoing', 'BSc in Computer Engineering & Artificial Intelligence', 'EPICODE Institute of Technology, third year, taught entirely in English.'],
-    ['2025 – 2026', 'Technical diploma in IT and Telecommunications', 'I.I.S. G.B. Odierna, alongside university.'],
+    ['2025 – 2026', 'Technical diploma in IT and Telecommunications', 'I.I.S. G.B. Odierna.'],
     ['2019 – 2024', 'High school diploma, applied sciences', 'I.I.S. G.B. Odierna.'],
   ],
 
